@@ -8,7 +8,7 @@ Tema escuro e monocromático. O fundo é uma galáxia de partículas que acompan
 
 - **Início**: galáxia interativa e apresentação.
 - **Sobre**: retrato em partículas, ficha e texto.
-- **Projetos**: [Astra](https://github.com/KauanDiNubila/astra) (monólito modular) e [Lexo](https://github.com/KauanDiNubila/lexo-backend) (microsserviços), com caso completo, diagrama de arquitetura interativo e decisões técnicas.
+- **Projetos**: [Astra](https://github.com/Kauan-Di/astra) (monólito modular) e [Lexo](https://github.com/Kauan-Di/lexo-backend) (microsserviços), com caso completo, diagrama de arquitetura interativo e decisões técnicas.
 - **Skills**: constelação por categoria, mostrando onde cada tecnologia foi usada.
 - **Formação**: faculdade e números de estudo, com as trilhas em uma gaveta.
 - **Contato**.

@@ -21,7 +21,7 @@ export const projects: Project[] = [
     name: "Astra",
     tag: "na Microsoft Store",
     summary: "Ecossistema de estudos e produtividade full-stack",
-    repo: "https://github.com/KauanDiNubila/astra",
+    repo: "https://github.com/Kauan-Di/astra",
     live: "https://astra-app.dev",
     store: "https://apps.microsoft.com/detail/9NRB7QNCJGSP?hl=pt-br&gl=BR",
     desc: "Plataforma de estudos e produtividade com camada social em tempo real (amigos e chat) e integração com o GitHub, com o back-end em arquitetura hexagonal.",
@@ -68,7 +68,7 @@ export const projects: Project[] = [
     name: "Lexo",
     tag: "microsserviços",
     summary: "SaaS multi-tenant para escritórios de advocacia",
-    repo: "https://github.com/KauanDiNubila/lexo-backend",
+    repo: "https://github.com/Kauan-Di/lexo-backend",
     live: "https://lexo-kauan1.duckdns.org",
     desc: "SaaS multi-tenant para escritórios de advocacia, construído para explorar os desafios reais de sistemas distribuídos.",
     capabilities: [

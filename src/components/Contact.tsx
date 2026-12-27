@@ -3,7 +3,7 @@ import { useDesktop } from "@/hooks/useDesktop"
 import { CV } from "@/data/cv"
 
 const links = [
-  { label: "GitHub", href: "https://github.com/KauanDiNubila" },
+  { label: "GitHub", href: "https://github.com/Kauan-Di" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/kauan-di-nubila-933562263" },
 ]
 
